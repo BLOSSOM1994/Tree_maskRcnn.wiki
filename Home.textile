@@ -8,7 +8,7 @@
 تغییر به<br/>
 `self.keras_model.add_metric(loss, name)`
 <br/>
-requirements باید جایگزین requirements شود 
+requirements موجود رت باید جایگزین requirements clone شده شود 
 <br/>
 https://drive.google.com/file/d/1gqS6_kvf-O8EpvfLZOiZU-3bOMyolgf8/view?usp=sharing
 </div >
