@@ -10,7 +10,7 @@
 <br/>
 requirements موجود راباید جایگزین requirements clone شده شود 
 <br/>
-فایل زیر بع درایو اضافه شود
+فایل زیر به درایو اضافه شود
 <br/>
 https://drive.google.com/file/d/1gqS6_kvf-O8EpvfLZOiZU-3bOMyolgf8/view?usp=sharing
 </div >
