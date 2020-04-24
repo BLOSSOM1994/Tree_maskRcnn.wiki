@@ -1,7 +1,7 @@
 
 <div dir="rtl">
-برای شروع پوشه> 
- **rcnn-test **و **colabnotebookssave** > را به درایو ریپازیتوری کولب اضاف می کنیم<br/>
+برای شروع پوشه 
+ **rcnn-test **و **colabnotebookssave**  را به درایو ریپازیتوری کولب اضاف می کنیم<br/>
 خط 2199 را از کدmodel.py باید تغییر داد
 <br/>
 `self.keras_model.metrics_tensors.append(loss)`
